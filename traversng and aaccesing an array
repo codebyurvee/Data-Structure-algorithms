@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Title</title>
+		<style>
+		</style>
+		<script>
+let data = [11,3,34,54,666,323,667,788,72,2322,44,2,3,877,5,3,232,977,5,775,4454,88];
+for( let i=0; i<data.length; i++){
+ document.write(`array ${i} is ${data[i]} <br>`)
+}
+let x = 9;
+document.write(data[x]);
+function getElement(){
+let el=document.getElementById("element").value
+       if(el<data.length && typeof parseInt(el) ==="number" && "number">=0) {
+         alert(data[el])
+			   }
+			   else{
+	    		 alert("this is not vaild");
+	    		 }
+			 }
+			 
+</script>
+</head>
+<body><hr>
+   <input type="text" id="element">
+	 <br>
+	 <button onclick=getElement()>get element</button>
+</body>
+
+</html>
